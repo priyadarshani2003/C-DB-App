@@ -156,7 +156,7 @@ namespace app10
         }
         private void btnupdate_Click(object sender, EventArgs e)
         {
-            DialogResult = MessageBox.Show("Do you really want to update this selected record","Update",MessageBoxButtons.YesNo,MessageBoxIcon.Question);
+            DialogResult = MessageBox.Show("Do you really want to update SUCCSESFULLY this selected record","Update",MessageBoxButtons.YesNo,MessageBoxIcon.Question);
             if(DialogResult==DialogResult.Yes)
             {
                 if(connection.State != ConnectionState.Open)
