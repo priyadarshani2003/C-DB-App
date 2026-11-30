@@ -213,7 +213,7 @@ namespace app10
 
                 sqlcmd.ExecuteNonQuery();
 
-                MessageBox.Show("Record Deleted!");
+                MessageBox.Show("Record Deleted Successfully!");
                 this.Clear();
                 this.getAllRecords();
                 this.calltoDGV();
